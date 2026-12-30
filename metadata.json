@@ -1,0 +1,10 @@
+{
+  "name": "Remix CHOMRAEUN-CHIN Memory Vault",
+  "description": "A modern, animated digital showcase for CHOMRAEUN-CHIN\u0027s wedding, family, wife, son, and milestone photos with voice memories, AI album organization, and switchable English/Khmer bilingual support.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

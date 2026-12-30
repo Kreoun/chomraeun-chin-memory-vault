@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --theme-canvas: #fff8f9;
+  --theme-accent: #e11d48;
+  --theme-accent-hover: #be123c;
+  --theme-accent-soft: #ffe4e6;
+}
+
+body {
+  background-color: var(--theme-canvas);
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
